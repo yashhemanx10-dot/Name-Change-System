@@ -83,5 +83,6 @@ Longest word: Hello
 ---
 
 ## Author
+**Hemant Bheekarry**
 
 Developed as part of university programming assignments.
